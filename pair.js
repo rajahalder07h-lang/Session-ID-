@@ -31,7 +31,7 @@ async function generateShortSession(credsPath) {
         // Generate session ID with prefix
         const y = new Date().getFullYear();
         const r = Math.random().toString(36).substring(2, 6).toUpperCase();
-        const sessionId = `KIRA-MD~`;
+        const sessionId = `GOKU-MD~`;
         
         // Return both session ID and encoded data
         return {
@@ -121,11 +121,11 @@ const fakeVCardQuoted = {
   },
   message: {
     contactMessage: {
-      displayName: "© KIRA-MD",
+      displayName: "© GOKU-MD",
       vcard: `BEGIN:VCARD
 VERSION:3.0
-FN:© KIRA-MD
-ORG:ArslanMD Official;
+FN:© GOKU-MD
+ORG:GOKU-MD;
 TEL;type=CELL;type=VOICE;waid=13135550002:+13135550002
 END:VCARD`
     }
@@ -134,15 +134,15 @@ END:VCARD`
 
 // ---- Caption (alive.js style bot details) ----
 const caption = `
-╭━〔 *ᴅᴀʀᴋʀᴀᴊᴀ-xᴍᴅ* 〕━··๏
+╭━〔 *GOKU-MD* 〕━··๏
 ┃★╭──────────────
-┃★│ 👑 Owner : *DARKRAJA Official*
+┃★│ 👑 Owner : *●⃝ᴅᴀ፝֟͠ʀᴋ 𝐑𝐀𝐉𝐀*
 ┃★│ 🤖 Baileys : *Multi Device*
 ┃★│ 💻 Type : *NodeJs*
 ┃★│ 🚀 Platform : *Render*
 ┃★│ ⚙️ Mode : *Public*
 ┃★│ 🔣 Prefix : *[ . ]*
-┃★│ 🏷️ Version : *8.0.0*
+┃★│ 🏷️ Version : *1.0.0*
 ┃★╰──────────────
 ╰━━━━━━━━━━━━━━┈⊷`;
 
@@ -150,15 +150,15 @@ const caption = `
 await sock.sendMessage(
   jid,
   {
-    image: { url: "https://files.catbox.moe/16i1l7.jpg" },
+    image: { url: "https://files.catbox.moe/bc3izj.png" },
     caption,
     contextInfo: {
       mentionedJid: [jid],
       forwardingScore: 999,
       isForwarded: true,
       forwardedNewsletterMessageInfo: {
-        newsletterJid: "120363348739987203@newsletter",
-        newsletterName: "❀༒★[ᴀʀꜱʟᴀɴ-ᴍᴅ]★༒❀",
+        newsletterJid: "120363428519137659@newsletter",
+        newsletterName: "❀༒★[GOKU-ᴍᴅ]★༒❀",
         serverMessageId: 143
       }
     }
